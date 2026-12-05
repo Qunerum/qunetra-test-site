@@ -1,10 +1,10 @@
 meta:
-	title: "Test website"
-	desc: "Test website for Qunetra"
+	title: Test website
+	desc: Test website for Qunetra
 :meta
 
 body:
-	t: Test title
-	Hello, World!
+	h2: Test title
+	t: Hello, World!
 	btn: Test Button
 :body
